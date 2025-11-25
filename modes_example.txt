@@ -1,0 +1,11 @@
+# modes_example.txt
+# Each line: n m real_coeff imag_coeff
+# three-mode example and a localized-packet example (uncomment whichever you want)
+1 1 1.0 0.0
+2 1 0.6 0.4
+1 2 0.4 -0.3
+
+# Example of a localized wavepacket (use only lines below if you prefer)
+# 8 8 0.8 0.0
+# 9 9 0.6 0.1
+# 10 10 0.4 -0.05
